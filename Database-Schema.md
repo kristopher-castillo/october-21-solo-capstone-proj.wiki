@@ -9,4 +9,4 @@ https://ibb.co/zbZPP5X
 https://ibb.co/6W4ByLt
 https://ibb.co/gz3qZYM
 
-![Schema](https://ibb.co/gz3qZYM)
+![Schema](https://i.ibb.co/QrfSv0F/PAT-Cooking.png
