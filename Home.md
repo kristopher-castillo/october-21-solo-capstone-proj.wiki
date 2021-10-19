@@ -1,1 +1,1 @@
-Welcome to the october-21-solo-capstone-proj wiki!
+This project is a NYT Cooking clone!
