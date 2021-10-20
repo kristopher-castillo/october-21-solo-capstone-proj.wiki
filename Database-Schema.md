@@ -1,2 +1,2 @@
 
-![Schema](https://i.ibb.co/hy8Wddg/PAT-Cooking.png)
+![Schema](https://i.ibb.co/MNBQXDf/PAT-Cooking.png)
